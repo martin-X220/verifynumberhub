@@ -1,0 +1,104 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792971886275,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793261994526,
+      "tag": "0001_smsman_purchase_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793578505794,
+      "tag": "0002_cancel_after_20_seconds",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793578885695,
+      "tag": "0003_withdrawal_escrow_payouts",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1793664527425,
+      "tag": "0004_admin_sales_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1793750796887,
+      "tag": "0005_support_settings_users_payout_refund",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1793923475608,
+      "tag": "0006_admin_withdrawals_and_breakdown",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1793923781936,
+      "tag": "0007_support_ai_sender",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1794325813247,
+      "tag": "0008_rules_acceptance",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794614756774,
+      "tag": "0009_fivesim_pricing",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796169903363,
+      "tag": "0010_shared_supplier_price_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796256211448,
+      "tag": "0011_selected_security_access_fixes",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796256727455,
+      "tag": "0012_fivesim_full_catalog_and_suspended_admin_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796256753864,
+      "tag": "0013_private_admin_support_outreach",
+      "breakpoints": true
+    }
+  ]
+}
